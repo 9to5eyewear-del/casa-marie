@@ -221,6 +221,39 @@ export interface Footer {
   copyright: string;
 }
 
+export interface LegalSection {
+  title: string;
+  body: string[];
+}
+
+export interface LegalDocument {
+  eyebrow: string;
+  title: string;
+  description: string;
+  lastUpdatedLabel: string;
+  lastUpdated: string;
+  sections: LegalSection[];
+  homeCta: string;
+  contactCta: string;
+}
+
+export interface LegalPages {
+  privacy: LegalDocument;
+  terms: LegalDocument;
+  accessibility: LegalDocument;
+}
+
+export interface AccessibilityWidget {
+  openLabel: string;
+  closeLabel: string;
+  title: string;
+  increaseText: string;
+  contrast: string;
+  reduceMotion: string;
+  reset: string;
+  statementLink: string;
+}
+
 export interface MyStayFeature {
   icon: string;
   title: string;
@@ -274,4 +307,6 @@ export interface SiteContent {
   contact: Contact;
   mystay: MyStay;
   footer: Footer;
+  legalPages: LegalPages;
+  accessibilityWidget: AccessibilityWidget;
 }

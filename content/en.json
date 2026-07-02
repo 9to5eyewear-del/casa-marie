@@ -298,9 +298,167 @@
       }
     ],
     "legal": [
-      { "id": "privacy", "label": "Privacy Policy", "href": "#" },
-      { "id": "terms", "label": "Terms", "href": "#" }
+      { "id": "privacy", "label": "Privacy Policy", "href": "/en/privacy" },
+      { "id": "terms", "label": "Terms", "href": "/en/terms" },
+      { "id": "accessibility", "label": "Accessibility", "href": "/en/accessibility" }
     ],
     "copyright": "Casa Marie. All rights reserved."
+  },
+  "legalPages": {
+    "privacy": {
+      "eyebrow": "Policy",
+      "title": "Privacy Policy",
+      "description": "This policy explains how Casa Marie collects, uses and protects information shared through the website and our contact channels.",
+      "lastUpdatedLabel": "Last updated",
+      "lastUpdated": "July 2026",
+      "homeCta": "Back to Home",
+      "contactCta": "Privacy Questions",
+      "sections": [
+        {
+          "title": "Information We Collect",
+          "body": [
+            "When you contact us through the website, WhatsApp, email or phone, we may collect your name, contact details, preferred stay dates, number of guests and the content of your message.",
+            "If you make a booking, reservation and payment details may be collected and processed through a secure external booking or payment provider. We do not store full credit card details on this website."
+          ]
+        },
+        {
+          "title": "How We Use Information",
+          "body": [
+            "We use information to respond to enquiries, handle booking requests, coordinate stays, send relevant information before and during your visit, and improve our service.",
+            "We will not send unrelated marketing communications without appropriate consent, and you may ask to opt out at any time."
+          ]
+        },
+        {
+          "title": "Sharing Information",
+          "body": [
+            "We share information only where needed to operate the service, such as with booking, payment, email, hosting or support providers, and only for a reasonable operational purpose.",
+            "We may also disclose information if required by law, court order, or to protect our rights and the safety of guests."
+          ]
+        },
+        {
+          "title": "Cookies and Analytics",
+          "body": [
+            "The website may use cookies and analytics tools for basic operation, security, user experience improvements and understanding general website usage.",
+            "You can block or delete cookies through your browser settings. Blocking all cookies may affect parts of the website."
+          ]
+        },
+        {
+          "title": "Retention, Security and Rights",
+          "body": [
+            "We keep information for as long as needed for the purpose for which it was collected, to comply with legal obligations, manage bookings and maintain service records.",
+            "You may contact us to request access, correction or deletion of personal information, subject to applicable law and legitimate operational or accounting needs."
+          ]
+        },
+        {
+          "title": "Contact",
+          "body": [
+            "For privacy questions, contact us at hello@casamarie.co.il or through the contact details on the website.",
+            "We may update this policy from time to time to reflect changes to the website, services or legal requirements."
+          ]
+        }
+      ]
+    },
+    "terms": {
+      "eyebrow": "Legal",
+      "title": "Terms of Use",
+      "description": "These terms govern use of the Casa Marie website and enquiries or bookings for the vacation apartment.",
+      "lastUpdatedLabel": "Last updated",
+      "lastUpdated": "July 2026",
+      "homeCta": "Back to Home",
+      "contactCta": "Terms Questions",
+      "sections": [
+        {
+          "title": "Using the Website",
+          "body": [
+            "The website is intended to present information about Casa Marie, the apartment, amenities, location, contact options and booking channels.",
+            "You may use the website only for personal and lawful purposes. You must not take actions that could harm the website, its availability, security or the experience of other users."
+          ]
+        },
+        {
+          "title": "Bookings and Payments",
+          "body": [
+            "Booking buttons may direct you to an external booking system or a direct contact channel. A booking is confirmed only after the process is completed and an explicit confirmation is issued.",
+            "Prices, availability, cancellation policy and payment terms may change. The terms shown in the booking system or in the booking confirmation are the binding terms."
+          ]
+        },
+        {
+          "title": "Guest Responsibilities",
+          "body": [
+            "Guests agree to provide accurate information, respect the apartment, building, neighbours and house rules, and remain responsible for damage caused by unreasonable use or rule violations.",
+            "Age limits, guest limits, quiet hours, smoking, pets or events may be restricted according to house rules shared before or during booking."
+          ]
+        },
+        {
+          "title": "Accuracy of Website Information",
+          "body": [
+            "We make reasonable efforts to keep information accurate and current, but images, descriptions, availability, prices and amenities may change from time to time.",
+            "If website information conflicts with a booking confirmation or written booking terms, the written booking terms prevail."
+          ]
+        },
+        {
+          "title": "External Links and Services",
+          "body": [
+            "The website may include links to maps, social networks, WhatsApp, booking systems or other external services.",
+            "Use of external services is governed by those providers' terms and privacy policies and is not controlled by Casa Marie."
+          ]
+        },
+        {
+          "title": "Liability and Updates",
+          "body": [
+            "The website is provided as is. To the extent permitted by law, Casa Marie is not liable for indirect or consequential damages arising from website use or reliance on general information shown here.",
+            "We may update these terms from time to time. Continued use of the website after an update means acceptance of the updated version."
+          ]
+        }
+      ]
+    },
+    "accessibility": {
+      "eyebrow": "Accessibility",
+      "title": "Accessibility Statement",
+      "description": "Casa Marie works to make this website accessible to all users, including people with disabilities, and to provide a clear, respectful and comfortable browsing experience.",
+      "lastUpdatedLabel": "Last updated",
+      "lastUpdated": "July 2026",
+      "homeCta": "Back to Home",
+      "contactCta": "Report Accessibility Issue",
+      "sections": [
+        {
+          "title": "Our Accessibility Commitment",
+          "body": [
+            "We aim to follow WCAG 2.1 Level AA principles where reasonably possible, according to the nature of the website and its content.",
+            "The website supports Hebrew right-to-left and English left-to-right layouts, semantic structure, clear headings and visible focus states for keyboard users."
+          ]
+        },
+        {
+          "title": "Accessibility Adjustments",
+          "body": [
+            "The website includes considered colour contrast, alternative text for meaningful images, keyboard navigation, clear focus rings and support for the user's reduced motion preference.",
+            "The accessibility button allows users to enlarge text, switch to high contrast and reduce animations. Preferences are saved locally in the user's browser."
+          ]
+        },
+        {
+          "title": "External Content and Services",
+          "body": [
+            "Some links on the website lead to external services such as WhatsApp, maps, social networks or a booking platform. The accessibility of those services depends on their providers.",
+            "If you experience difficulty with an external service related to booking, we will do our best to assist through an alternative channel."
+          ]
+        },
+        {
+          "title": "Feedback and Contact",
+          "body": [
+            "If you find an accessibility issue, unclear content or an action that is not accessible, please contact us at hello@casamarie.co.il or through the contact details on the website.",
+            "To help us respond quickly, please include the page URL, a description of the issue, and the device and browser you used."
+          ]
+        }
+      ]
+    }
+  },
+  "accessibilityWidget": {
+    "openLabel": "Open accessibility tools",
+    "closeLabel": "Close accessibility tools",
+    "title": "Accessibility",
+    "increaseText": "Increase text",
+    "contrast": "High contrast",
+    "reduceMotion": "Reduce motion",
+    "reset": "Reset",
+    "statementLink": "Accessibility statement"
   }
 }

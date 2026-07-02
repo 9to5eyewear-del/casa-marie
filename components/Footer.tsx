@@ -17,6 +17,8 @@ export default function Footer({
   locale: Locale;
 }) {
   const year = new Date().getFullYear();
+  const hrefFor = (href: string) => (href.startsWith('#') ? `/${locale}/${href}` : href);
+
   return (
     <footer className="relative bg-brown-dark text-warmwhite/80 overflow-hidden">
       <DesertRange className="pointer-events-none absolute top-0 inset-x-0 w-full h-24 text-warmwhite/10" />
@@ -54,7 +56,7 @@ export default function Footer({
           <div key={col.title} className="flex flex-col gap-3">
             <span className="text-xs uppercase tracking-wide2 text-clay-light">{col.title}</span>
             {col.links.map((l) => (
-              <a key={l.id} href={l.href} className="text-sm hover:text-warmwhite transition-colors">
+              <a key={l.id} href={hrefFor(l.href)} className="text-sm hover:text-warmwhite transition-colors">
                 {l.label}
               </a>
             ))}
@@ -90,9 +92,9 @@ export default function Footer({
         <span>© {year} {data.copyright}</span>
         <div className="flex items-center gap-6">
           {data.legal.map((l) => (
-            <a key={l.id} href={l.href} className="hover:text-warmwhite transition-colors">
+            <Link key={l.id} href={hrefFor(l.href)} className="hover:text-warmwhite transition-colors">
               {l.label}
-            </a>
+            </Link>
           ))}
         </div>
       </div>

@@ -26,6 +26,29 @@ html[lang='he'] {
     -webkit-font-smoothing: antialiased;
   }
 
+  html[data-a11y-font] {
+    font-size: 112.5%;
+  }
+
+  html[data-a11y-contrast] body {
+    @apply bg-white text-black;
+  }
+
+  html[data-a11y-contrast] a {
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+  }
+
+  html[data-a11y-motion] {
+    scroll-behavior: auto;
+  }
+
+  html[data-a11y-motion] *, html[data-a11y-motion] *::before, html[data-a11y-motion] *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+
   /* Elegant heading defaults */
   h1, h2, h3, h4 {
     @apply font-display;

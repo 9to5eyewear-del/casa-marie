@@ -5,6 +5,7 @@ import '../globals.css';
 import { isLocale, localeConfig, locales, type Locale } from '@/lib/i18n';
 import { getContent } from '@/lib/content';
 import { buildMetadata } from '@/lib/seo';
+import AccessibilityWidget from '@/components/AccessibilityWidget';
 
 /* Body & UI — clean, legible, bilingual. */
 const heebo = Heebo({
@@ -55,7 +56,9 @@ export default async function LocaleLayout({
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
 
-  const { dir, htmlLang } = localeConfig[locale as Locale];
+  const l = locale as Locale;
+  const { dir, htmlLang } = localeConfig[l];
+  const c = getContent(l);
 
   return (
     <html
@@ -63,7 +66,10 @@ export default async function LocaleLayout({
       dir={dir}
       className={`${heebo.variable} ${cormorant.variable} ${frankRuhl.variable}`}
     >
-      <body>{children}</body>
+      <body>
+        {children}
+        <AccessibilityWidget locale={l} data={c.accessibilityWidget} />
+      </body>
     </html>
   );
 }
