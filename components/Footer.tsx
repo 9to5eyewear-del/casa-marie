@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Icon from './Icons';
 import BookButton from './BookButton';
+import Logo from './Logo';
 import { DesertRange, SunDivider } from './Illustrations';
 import type { Locale } from '@/lib/i18n';
 import type { Footer as FooterContent, Settings, SocialLink } from '@/lib/content-types';
@@ -25,9 +26,7 @@ export default function Footer({
 
       {/* CTA band */}
       <div className="container-content relative pt-28 pb-16 text-center flex flex-col items-center gap-6">
-        <span className="font-display text-3xl sm:text-4xl tracking-[0.18em] uppercase text-warmwhite font-light">
-          {settings.logoText}
-        </span>
+        <Logo alt={settings.brandName} className="w-56 rounded-md sm:w-72" />
         <SunDivider className="w-40 h-6 text-clay-light/60" />
         <p className="max-w-xl text-warmwhite/70 leading-relaxed">{data.tagline}</p>
         <BookButton settings={settings} label={settings.bookLabel} variant="light" />
@@ -36,9 +35,7 @@ export default function Footer({
       <div className="container-content relative grid sm:grid-cols-2 lg:grid-cols-4 gap-10 pb-14 border-t border-warmwhite/10 pt-14">
         {/* Brand + contact */}
         <div className="flex flex-col gap-4">
-          <span className="font-display text-lg tracking-[0.2em] uppercase text-warmwhite">
-            {settings.brandName}
-          </span>
+          <Logo alt={settings.brandName} className="w-36 rounded-sm" />
           <span className="text-sm">{settings.logoTagline}</span>
           <a href={`tel:${settings.phone}`} className="text-sm hover:text-warmwhite" dir="ltr">
             {settings.phone}

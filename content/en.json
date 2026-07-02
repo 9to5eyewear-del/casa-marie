@@ -59,41 +59,45 @@
     "videoUrl": "https://www.youtube.com/embed/ScMzIvxBSi4",
     "scrollHint": "Scroll to explore",
     "quickFacts": [
-      { "icon": "guests", "label": "Up to 6 guests" },
-      { "icon": "bed", "label": "2 suites" },
-      { "icon": "beach", "label": "6 min to the sea" },
+      { "icon": "guests", "label": "Up to 4 guests" },
+      { "icon": "bed", "label": "1 bedroom" },
+      { "icon": "sofa", "label": "Sofa bed in living room" },
+      { "icon": "mapPin", "label": "Central location" },
       { "icon": "star", "label": "4.97 · Superhost" }
     ]
   },
   "highlights": {
     "eyebrow": "The Residence",
-    "title": "Designed for effortless calm",
+    "title": "Apartment Details",
     "items": [
-      { "icon": "guests", "label": "Guests", "value": "Up to 6" },
-      { "icon": "bed", "label": "Bedrooms", "value": "2 Suites" },
-      { "icon": "bath", "label": "Bathrooms", "value": "2 Full" },
-      { "icon": "beach", "label": "To the Beach", "value": "6 min walk" },
+      { "icon": "guests", "label": "Comfortable for up to 4 people", "value": "Up to 4" },
+      { "icon": "bed", "label": "A calm bedroom", "value": "1 Bedroom" },
+      { "icon": "sofa", "label": "Sofa bed in the small living room", "value": "Sofa Bed" },
+      { "icon": "mapPin", "label": "A convenient central base in Eilat", "value": "Central" },
       { "icon": "wifi", "label": "Wi-Fi", "value": "Fibre 300" },
       { "icon": "ac", "label": "Climate", "value": "Full A/C" },
-      { "icon": "kitchen", "label": "Kitchen", "value": "Fully Equipped" },
-      { "icon": "parking", "label": "Parking", "value": "Private" }
+      { "icon": "washer", "label": "Washing machine in the apartment", "value": "Laundry" },
+      { "icon": "sun", "label": "Warm Eilat-inspired atmosphere", "value": "Desert Hosting" }
     ]
   },
   "about": {
     "eyebrow": "Welcome to Casa Marie",
-    "title": "A quiet luxury retreat on the edge of the desert and the sea",
+    "title": "There is something special about Eilat",
     "paragraphs": [
-      "Casa Marie is a boutique residence created for travellers who value stillness, light and considered design. Warm stone, natural linen and soft desert tones set a tone of calm the moment you arrive.",
-      "Just moments from the Red Sea and framed by the Eilat mountains, the apartment is a private sanctuary — thoughtfully composed, generously spaced and cared for like a home rather than a rental.",
-      "We keep things simple: fine bedding, a fully equipped kitchen, a sunlit terrace and everything you need to slow down and stay a while."
+      "♥",
+      "The meeting point of the sea, the Edom Mountains and the quiet of the desert creates a kind of magic that cannot be explained, only felt.",
+      "Casa Marie was born from a love for Eilat, the desert and heartfelt hospitality. We created a calm, warm place where you can slow down, breathe and connect with the unique rhythm of Israel's southern city.",
+      "We believe that a place designed with love, thought and care can turn every vacation into a more pleasant experience.",
+      "Wishing you a stay full of beautiful moments and good memories.",
+      "With love,"
     ],
     "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=80",
     "imageSecondary": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=80",
-    "signature": "— The Casa Marie Family",
+    "signature": "The Casa Marie Family ♥",
     "stats": [
       { "value": "4.97", "label": "Guest rating" },
       { "value": "120+", "label": "Happy stays" },
-      { "value": "6 min", "label": "To the sea" }
+      { "value": "Central", "label": "Eilat location" }
     ]
   },
   "gallery": {
@@ -142,22 +146,19 @@
     ]
   },
   "amenities": {
-    "eyebrow": "Amenities",
-    "title": "Everything considered, nothing excessive",
-    "subtitle": "Fine essentials and quiet comforts for a truly restful stay.",
+    "eyebrow": "Apartment & Amenities",
+    "title": "Everything you need for a clear, calm stay",
+    "subtitle": "Scroll through the apartment details and key amenities in one place.",
+    "scrollHint": "Scroll sideways",
     "items": [
-      { "icon": "wifi", "title": "Fibre Wi-Fi", "desc": "Fast 300Mb fibre throughout, ideal for work or streaming." },
-      { "icon": "ac", "title": "Climate Control", "desc": "Individually controlled air conditioning in every room." },
-      { "icon": "kitchen", "title": "Chef's Kitchen", "desc": "Fully equipped with premium cookware and Nespresso." },
-      { "icon": "tv", "title": "Smart TV", "desc": "Wall-mounted smart TVs with your favourite apps." },
-      { "icon": "parking", "title": "Private Parking", "desc": "Reserved on-site parking, free for guests." },
-      { "icon": "beach", "title": "Beach Access", "desc": "A gentle six-minute walk to the Red Sea shoreline." },
-      { "icon": "towel", "title": "Hotel Linens", "desc": "Crisp cotton linens and plush towels, freshly pressed." },
-      { "icon": "washer", "title": "Laundry", "desc": "In-home washer and dryer with premium detergents." },
-      { "icon": "coffee", "title": "Welcome Tray", "desc": "Local coffee, tea and a small desert welcome on arrival." },
-      { "icon": "safe", "title": "In-Room Safe", "desc": "Secure digital safe for valuables and documents." },
-      { "icon": "workspace", "title": "Quiet Workspace", "desc": "A calm desk nook for the occasional working morning." },
-      { "icon": "balcony", "title": "Sun Terrace", "desc": "Private terrace with lounge seating and desert views." }
+      { "icon": "sun", "title": "Luxury Desert Design", "desc": "Warm, modern design with a distinctive atmosphere." },
+      { "icon": "mapPin", "title": "Central Location", "desc": "Restaurants, cafés, supermarkets and attractions right below the apartment." },
+      { "icon": "guests", "title": "Up to 4 Guests", "desc": "Ideal for couples, families and friends." },
+      { "icon": "bed", "title": "Indulgent Queen Bed", "desc": "Quality sleep with an especially comfortable mattress." },
+      { "icon": "lock", "title": "Smart Check-in 24/7", "desc": "Independent, fast and convenient entry at any hour." },
+      { "icon": "wifi", "title": "Fast Wi-Fi & Smart TV", "desc": "Fast internet and a smart TV for entertainment and work." },
+      { "icon": "kitchen", "title": "Equipped Kitchen", "desc": "Everything needed for preparing meals and a comfortable stay." },
+      { "icon": "sparkle", "title": "Hotel-Level Cleanliness", "desc": "A clean, carefully prepared apartment ready for every guest." }
     ]
   },
   "discover": {
@@ -166,7 +167,7 @@
     "subtitle": "Where the desert meets the Red Sea — a warm, sunlit corner of Israel to explore at your own pace.",
     "items": [
       { "icon": "coral", "title": "Coral Reef Reserve", "desc": "One of the world's northernmost coral reefs, alive with colour.", "distance": "10 min drive" },
-      { "icon": "beach", "title": "Red Sea Beaches", "desc": "Calm, clear waters and golden sand along the promenade.", "distance": "6 min walk" },
+      { "icon": "beach", "title": "Red Sea Beaches", "desc": "Calm, clear waters and golden sand along the promenade.", "distance": "Central location" },
       { "icon": "mountain", "title": "Eilat Mountains", "desc": "Dramatic desert trails, canyons and golden-hour viewpoints.", "distance": "15 min drive" },
       { "icon": "restaurant", "title": "Dining & Wine", "desc": "Seafront restaurants, chef tables and relaxed local kitchens.", "distance": "5 min walk" },
       { "icon": "coffee", "title": "Coffee & Cafés", "desc": "Specialty coffee houses and shaded morning corners.", "distance": "3 min walk" },
@@ -177,18 +178,20 @@
   },
   "location": {
     "eyebrow": "Location",
-    "title": "Perfectly placed on Ha'Almogim Street",
-    "subtitle": "Quiet residential calm, moments from the sea, dining and the promenade.",
+    "title": "A convenient central Eilat location",
+    "subtitle": "The exact address is shared with guests after booking confirmation.",
+    "publicLocation": "Ha'Almogim area, Eilat, Israel",
+    "markerLabel": "Location marked on the map",
     "distances": [
-      { "icon": "beach", "label": "Red Sea Beach", "time": "6 min walk" },
+      { "icon": "beach", "label": "Red Sea Beach", "time": "Central location" },
       { "icon": "restaurant", "label": "Restaurants", "time": "5 min walk" },
       { "icon": "shopping", "label": "Shopping & Promenade", "time": "8 min walk" },
       { "icon": "coffee", "label": "Cafés & Market", "time": "3 min walk" },
       { "icon": "coral", "label": "Coral Reef Reserve", "time": "10 min drive" },
       { "icon": "airport", "label": "Ramon Airport", "time": "18 min drive" }
     ],
-    "mapEmbedUrl": "https://www.google.com/maps?q=Ha'Almogim+Street,+Eilat,+Israel&output=embed",
-    "navigationUrl": "https://www.google.com/maps/dir/?api=1&destination=Ha%27Almogim+Street+Eilat+Israel",
+    "mapEmbedUrl": "https://maps.google.com/maps?hl=en&q=Ha%27Almogim%2025%2C%20Eilat%2C%20Israel&z=17&output=embed",
+    "navigationUrl": "https://www.google.com/maps/dir/?api=1&destination=Ha%27Almogim+25,+Eilat,+Israel",
     "navigateLabel": "Get Directions"
   },
   "reviewsGoogle": {
@@ -225,8 +228,8 @@
     "title": "Frequently asked",
     "items": [
       { "q": "What are the check-in and check-out times?", "a": "Check-in is from 3:00 PM and check-out is by 11:00 AM. Flexible timing can often be arranged on request." },
-      { "q": "How far is the beach?", "a": "The Red Sea shoreline is a gentle six-minute walk from the residence." },
-      { "q": "Is parking available?", "a": "Yes — private on-site parking is included at no extra cost for our guests." },
+      { "q": "How many guests can the apartment host?", "a": "The apartment is suitable for up to 4 people, with one bedroom and a sofa bed in the small living room." },
+      { "q": "Is parking available?", "a": "The apartment does not include reserved or private parking. Public parking may be available nearby subject to occupancy and local signage." },
       { "q": "Do you allow long stays?", "a": "Absolutely. We welcome longer stays and offer special weekly and monthly rates." },
       { "q": "How do I book?", "a": "Simply use any \"Book Your Stay\" button on this page. You'll be guided through a secure booking in moments." }
     ]
@@ -431,7 +434,7 @@
           "title": "Accessibility Adjustments",
           "body": [
             "The website includes considered colour contrast, alternative text for meaningful images, keyboard navigation, clear focus rings and support for the user's reduced motion preference.",
-            "The accessibility button allows users to enlarge text, switch to high contrast and reduce animations. Preferences are saved locally in the user's browser."
+            "The accessibility button allows users to enlarge text, switch to high contrast, reduce animations, underline links, use a more readable font, increase text spacing and enable grayscale mode. Preferences are saved locally in the user's browser."
           ]
         },
         {
@@ -458,7 +461,24 @@
     "increaseText": "Increase text",
     "contrast": "High contrast",
     "reduceMotion": "Reduce motion",
+    "underlineLinks": "Underline links",
+    "readableFont": "Readable font",
+    "textSpacing": "Text spacing",
+    "grayscale": "Grayscale",
     "reset": "Reset",
     "statementLink": "Accessibility statement"
+  },
+  "cookieBanner": {
+    "title": "We use cookies",
+    "description": "This website uses essential cookies for proper operation, saved preferences and a better browsing experience. You can choose whether to allow anonymous analytics cookies as well.",
+    "acceptAll": "Accept all",
+    "essentialOnly": "Essential only",
+    "manage": "Manage preferences",
+    "save": "Save choice",
+    "privacyLink": "Privacy policy",
+    "necessaryTitle": "Essential cookies",
+    "necessaryDescription": "Required for website operation, basic preferences and a secure browsing experience. They cannot be disabled from this banner.",
+    "analyticsTitle": "Analytics cookies",
+    "analyticsDescription": "Help us understand general website usage and improve the site. We will use them only if you choose to allow them."
   }
 }

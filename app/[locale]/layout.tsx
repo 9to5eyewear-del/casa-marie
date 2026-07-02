@@ -6,6 +6,7 @@ import { isLocale, localeConfig, locales, type Locale } from '@/lib/i18n';
 import { getContent } from '@/lib/content';
 import { buildMetadata } from '@/lib/seo';
 import AccessibilityWidget from '@/components/AccessibilityWidget';
+import CookieBanner from '@/components/CookieBanner';
 
 /* Body & UI — clean, legible, bilingual. */
 const heebo = Heebo({
@@ -68,6 +69,7 @@ export default async function LocaleLayout({
     >
       <body>
         {children}
+        <CookieBanner locale={l} data={c.cookieBanner} />
         <AccessibilityWidget locale={l} data={c.accessibilityWidget} />
       </body>
     </html>

@@ -1,5 +1,6 @@
 import Icon from './Icons';
 import Reveal from './Reveal';
+import Logo from './Logo';
 import type { LocationSection, Settings } from '@/lib/content-types';
 
 export default function Location({
@@ -24,7 +25,7 @@ export default function Location({
             <p className="inline-flex items-center gap-2 text-terracotta">
               <Icon name="mapPin" className="w-5 h-5" />
               <span className="font-medium">
-                {settings.address}, {settings.city}, {settings.country}
+                {data.publicLocation}
               </span>
             </p>
           </Reveal>
@@ -64,20 +65,27 @@ export default function Location({
         <Reveal className="relative">
           <div className="overflow-hidden rounded-4xl shadow-card border border-sand-200/70 aspect-square lg:aspect-[4/5]">
             <iframe
-              title={`${settings.brandName} — ${settings.address}`}
+              title={`${settings.brandName} — ${data.publicLocation}`}
               src={data.mapEmbedUrl}
               className="w-full h-full grayscale-[0.15] contrast-[1.02]"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
             />
           </div>
+          <div className="pointer-events-none absolute left-1/2 top-1/2 z-10 flex -translate-x-1/2 -translate-y-full flex-col items-center">
+            <div className="rounded-3xl bg-warmwhite/95 p-3 shadow-float ring-2 ring-terracotta/40 backdrop-blur">
+              <Logo alt={settings.brandName} className="w-28 rounded-2xl" tone="dark" />
+            </div>
+            <span className="-mt-1 h-5 w-5 rotate-45 rounded-br-sm bg-warmwhite shadow-soft ring-brown/10" />
+            <span className="mt-2 h-3 w-3 rounded-full bg-terracotta shadow-[0_0_0_8px_rgba(177,92,60,0.18)]" />
+          </div>
           <div className="absolute top-5 ltr:left-5 rtl:right-5 rounded-2xl bg-warmwhite/95 backdrop-blur px-4 py-3 shadow-float flex items-center gap-3">
             <span className="grid place-items-center w-9 h-9 rounded-xl bg-terracotta text-warmwhite">
               <Icon name="mapPin" className="w-4 h-4" />
             </span>
             <span className="flex flex-col leading-tight">
-              <span className="font-display text-sm text-ink">{settings.brandName}</span>
-              <span className="text-xs text-stone">{settings.address}</span>
+              <Logo alt={settings.brandName} className="w-20 rounded-sm" tone="dark" />
+              <span className="text-xs text-stone">{data.markerLabel}</span>
             </span>
           </div>
         </Reveal>

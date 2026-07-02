@@ -28,6 +28,13 @@ const paths: Record<string, React.ReactNode> = {
       <path d="M6.5 9V8a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 12.5 8v1" />
     </>
   ),
+  sofa: (
+    <>
+      <path d="M6 11V9a3 3 0 0 1 3-3h6a3 3 0 0 1 3 3v2" />
+      <path d="M4 12.5A2.5 2.5 0 0 1 6.5 10H7v5h10v-5h.5A2.5 2.5 0 0 1 20 12.5V18H4v-5.5Z" />
+      <path d="M6 18v2M18 18v2M8 15h8" />
+    </>
+  ),
   bath: (
     <>
       <path d="M4 11V6.5A2.5 2.5 0 0 1 6.5 4c1.2 0 2 .7 2.2 1.6" />
@@ -237,6 +244,13 @@ const paths: Record<string, React.ReactNode> = {
     </>
   ),
   // ---- UI / brand ----
+  home: (
+    <>
+      <path d="M4 11.5 12 4l8 7.5" />
+      <path d="M6.5 10.5V20h11v-9.5" />
+      <path d="M10 20v-5h4v5" />
+    </>
+  ),
   star: (
     <path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 17l-5.2 2.6 1-5.8L3.5 9.7l5.9-.9z" />
   ),
@@ -283,6 +297,15 @@ const paths: Record<string, React.ReactNode> = {
     <>
       <circle cx="12" cy="12" r="8.5" />
       <path d="M3.5 12h17M12 3.5c2.5 2.4 2.5 14.6 0 17M12 3.5c-2.5 2.4-2.5 14.6 0 17" />
+    </>
+  ),
+  accessibility: (
+    <>
+      <circle cx="12" cy="4.5" r="2" />
+      <path d="M4.5 9h15" />
+      <path d="M12 7v5.5" />
+      <path d="M8 21l2.2-7.5h3.6L16 21" />
+      <path d="M9 12.5 6.5 18M15 12.5l2.5 5.5" />
     </>
   ),
   chevronDown: <path d="m6 9 6 6 6-6" />,

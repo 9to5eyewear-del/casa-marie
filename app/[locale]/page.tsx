@@ -5,7 +5,6 @@ import { buildJsonLd } from '@/lib/seo';
 
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
-import Highlights from '@/components/Highlights';
 import About from '@/components/About';
 import Gallery from '@/components/Gallery';
 import VideoSection from '@/components/VideoSection';
@@ -40,11 +39,10 @@ export default async function HomePage({
 
       <main>
         <Hero hero={c.hero} settings={c.settings} />
-        <Highlights data={c.highlights} />
+        <Amenities data={c.amenities} />
         <About data={c.about} />
         <Gallery data={c.gallery} />
         <VideoSection teaser={c.videoTeaser} videos={c.videos} />
-        <Amenities data={c.amenities} />
         <Discover data={c.discover} />
         <Location data={c.location} settings={c.settings} />
         <Reviews google={c.reviewsGoogle} airbnb={c.reviewsAirbnb} />

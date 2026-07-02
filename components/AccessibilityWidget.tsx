@@ -2,6 +2,7 @@
 
 import * as React from 'react';
 import Link from 'next/link';
+import Icon from './Icons';
 import type { AccessibilityWidget as AccessibilityWidgetContent } from '@/lib/content-types';
 import type { Locale } from '@/lib/i18n';
 
@@ -10,23 +11,45 @@ type Props = {
   data: AccessibilityWidgetContent;
 };
 
-type Preference = 'font' | 'contrast' | 'motion';
+type Preference =
+  | 'font'
+  | 'contrast'
+  | 'motion'
+  | 'links'
+  | 'readableFont'
+  | 'spacing'
+  | 'grayscale';
 
 const STORAGE_KEY = 'casa-marie-accessibility';
+const DEFAULT_PREFERENCES: Record<Preference, boolean> = {
+  font: false,
+  contrast: false,
+  motion: false,
+  links: false,
+  readableFont: false,
+  spacing: false,
+  grayscale: false,
+};
 
 export default function AccessibilityWidget({ locale, data }: Props) {
   const [open, setOpen] = React.useState(false);
-  const [active, setActive] = React.useState<Record<Preference, boolean>>({
-    font: false,
-    contrast: false,
-    motion: false,
-  });
+  const [active, setActive] = React.useState<Record<Preference, boolean>>(DEFAULT_PREFERENCES);
+
+  const preferences: { id: Preference; label: string }[] = [
+    { id: 'font', label: data.increaseText },
+    { id: 'contrast', label: data.contrast },
+    { id: 'motion', label: data.reduceMotion },
+    { id: 'links', label: data.underlineLinks },
+    { id: 'readableFont', label: data.readableFont },
+    { id: 'spacing', label: data.textSpacing },
+    { id: 'grayscale', label: data.grayscale },
+  ];
 
   React.useEffect(() => {
     try {
       const saved = window.localStorage.getItem(STORAGE_KEY);
       if (saved) {
-        setActive(JSON.parse(saved) as Record<Preference, boolean>);
+        setActive({ ...DEFAULT_PREFERENCES, ...JSON.parse(saved) });
       }
     } catch {
       // Local storage can be unavailable in private browsing modes.
@@ -38,6 +61,10 @@ export default function AccessibilityWidget({ locale, data }: Props) {
     root.toggleAttribute('data-a11y-font', active.font);
     root.toggleAttribute('data-a11y-contrast', active.contrast);
     root.toggleAttribute('data-a11y-motion', active.motion);
+    root.toggleAttribute('data-a11y-links', active.links);
+    root.toggleAttribute('data-a11y-readable-font', active.readableFont);
+    root.toggleAttribute('data-a11y-spacing', active.spacing);
+    root.toggleAttribute('data-a11y-grayscale', active.grayscale);
 
     try {
       window.localStorage.setItem(STORAGE_KEY, JSON.stringify(active));
@@ -51,13 +78,13 @@ export default function AccessibilityWidget({ locale, data }: Props) {
   };
 
   const reset = () => {
-    setActive({ font: false, contrast: false, motion: false });
+    setActive(DEFAULT_PREFERENCES);
   };
 
   return (
-    <div className="fixed bottom-6 ltr:left-6 rtl:right-6 z-50 flex flex-col items-start gap-3">
+    <div className="fixed bottom-24 ltr:left-6 rtl:right-6 z-50 flex flex-col items-start gap-3 sm:bottom-6">
       <div
-        className={`w-[min(18rem,calc(100vw-3rem))] rounded-3xl border border-brown/10 bg-warmwhite/95 p-4 text-ink shadow-float backdrop-blur transition-all duration-300 ${
+        className={`w-[min(20rem,calc(100vw-3rem))] rounded-3xl border border-brown/10 bg-warmwhite/95 p-4 text-ink shadow-float backdrop-blur transition-all duration-300 ${
           open ? 'translate-y-0 opacity-100' : 'pointer-events-none translate-y-3 opacity-0'
         }`}
       >
@@ -73,16 +100,16 @@ export default function AccessibilityWidget({ locale, data }: Props) {
           </button>
         </div>
 
-        <div className="mt-4 grid gap-2">
-          <ToggleButton active={active.font} onClick={() => toggle('font')}>
-            {data.increaseText}
-          </ToggleButton>
-          <ToggleButton active={active.contrast} onClick={() => toggle('contrast')}>
-            {data.contrast}
-          </ToggleButton>
-          <ToggleButton active={active.motion} onClick={() => toggle('motion')}>
-            {data.reduceMotion}
-          </ToggleButton>
+        <div className="mt-4 grid gap-2 sm:grid-cols-2">
+          {preferences.map((preference) => (
+            <ToggleButton
+              key={preference.id}
+              active={active[preference.id]}
+              onClick={() => toggle(preference.id)}
+            >
+              {preference.label}
+            </ToggleButton>
+          ))}
         </div>
 
         <div className="mt-4 flex items-center justify-between gap-3 text-sm">
@@ -102,9 +129,7 @@ export default function AccessibilityWidget({ locale, data }: Props) {
         aria-label={open ? data.closeLabel : data.openLabel}
         aria-expanded={open}
       >
-        <span className="text-base font-semibold" aria-hidden="true">
-          Aa
-        </span>
+        <Icon name="accessibility" className="h-7 w-7" strokeWidth={1.8} />
       </button>
     </div>
   );

@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import Logo from '@/components/Logo';
 
 export default function NotFound() {
   return (
@@ -8,8 +9,8 @@ export default function NotFound() {
         <p className="text-stone-dark max-w-sm">
           The page you’re looking for has drifted into the desert.
         </p>
-        <Link href="/he" className="btn-primary">
-          Casa Marie
+        <Link href="/he" className="inline-flex rounded-2xl bg-black p-2 shadow-soft transition-transform hover:-translate-y-0.5" aria-label="Casa Marie">
+          <Logo className="w-36 rounded-xl" />
         </Link>
       </div>
     </main>

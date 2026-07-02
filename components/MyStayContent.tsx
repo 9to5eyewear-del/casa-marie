@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import Icon from './Icons';
 import Reveal from './Reveal';
+import Logo from './Logo';
 import { DesertRange, SunBurst } from './Illustrations';
 import type { Locale } from '@/lib/i18n';
 import type { MyStay, Settings } from '@/lib/content-types';
@@ -65,9 +66,9 @@ export default function MyStayContent({
         </div>
 
         <div className="container-content mt-16 text-center">
-          <Link href={`/${locale}`} className="btn-ghost group">
+          <Link href={`/${locale}`} className="btn-ghost group" aria-label={settings.brandName}>
             <Icon name="arrowRight" className="w-4 h-4 rotate-180 rtl:rotate-0" />
-            {settings.brandName}
+            <Logo alt={settings.brandName} className="w-24 rounded-sm" tone="dark" />
           </Link>
         </div>
       </section>

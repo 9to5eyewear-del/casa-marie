@@ -30,13 +30,38 @@ html[lang='he'] {
     font-size: 112.5%;
   }
 
+  html[data-a11y-readable-font] {
+    --font-display: var(--font-heebo), system-ui, sans-serif;
+  }
+
+  html[data-a11y-spacing] body {
+    letter-spacing: 0.04em;
+    line-height: 1.8;
+  }
+
+  html[data-a11y-spacing] p,
+  html[data-a11y-spacing] li {
+    word-spacing: 0.08em;
+  }
+
   html[data-a11y-contrast] body {
     @apply bg-white text-black;
   }
 
-  html[data-a11y-contrast] a {
+  html[data-a11y-contrast] a,
+  html[data-a11y-links] a {
     text-decoration: underline;
     text-underline-offset: 0.18em;
+  }
+
+  html[data-a11y-contrast] img,
+  html[data-a11y-contrast] video,
+  html[data-a11y-contrast] iframe {
+    filter: contrast(1.15);
+  }
+
+  html[data-a11y-grayscale] {
+    filter: grayscale(1);
   }
 
   html[data-a11y-motion] {

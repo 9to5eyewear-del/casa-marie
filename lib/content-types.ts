@@ -120,6 +120,7 @@ export interface Amenities {
   eyebrow: string;
   title: string;
   subtitle: string;
+  scrollHint: string;
   items: Amenity[];
 }
 
@@ -147,6 +148,8 @@ export interface LocationSection {
   eyebrow: string;
   title: string;
   subtitle: string;
+  publicLocation: string;
+  markerLabel: string;
   distances: Distance[];
   mapEmbedUrl: string;
   navigationUrl: string;
@@ -250,8 +253,26 @@ export interface AccessibilityWidget {
   increaseText: string;
   contrast: string;
   reduceMotion: string;
+  underlineLinks: string;
+  readableFont: string;
+  textSpacing: string;
+  grayscale: string;
   reset: string;
   statementLink: string;
+}
+
+export interface CookieBanner {
+  title: string;
+  description: string;
+  acceptAll: string;
+  essentialOnly: string;
+  manage: string;
+  save: string;
+  privacyLink: string;
+  necessaryTitle: string;
+  necessaryDescription: string;
+  analyticsTitle: string;
+  analyticsDescription: string;
 }
 
 export interface MyStayFeature {
@@ -309,4 +330,5 @@ export interface SiteContent {
   footer: Footer;
   legalPages: LegalPages;
   accessibilityWidget: AccessibilityWidget;
+  cookieBanner: CookieBanner;
 }

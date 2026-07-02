@@ -50,9 +50,9 @@ export default function Hero({
       {/* Editorial inset frame */}
       <div className="pointer-events-none absolute inset-4 sm:inset-6 lg:inset-8 rounded-[1.75rem] border border-warmwhite/15" />
 
-      {/* Content */}
+      {/* Content — centered main heading */}
       <div className="container-content relative z-10 pt-28 pb-28 text-warmwhite">
-        <div className="max-w-3xl flex flex-col gap-6">
+        <div className="mx-auto flex max-w-3xl flex-col items-center text-center gap-6">
           <span className="eyebrow text-clay-light motion-safe:animate-fade-up">
             <span className="hairline bg-clay-light/60" />
             {hero.eyebrow}
@@ -63,10 +63,11 @@ export default function Hero({
           </h1>
 
           <div className="flex items-center gap-4 motion-safe:animate-fade-up [animation-delay:220ms]">
-            <SunDivider className="hidden sm:block w-28 h-5 text-clay-light/70" />
+            <SunDivider className="hidden sm:block w-24 h-5 text-clay-light/70" />
             <p className="text-xl sm:text-2xl font-light text-warmwhite/90">
               {hero.subtitle}
             </p>
+            <SunDivider className="hidden sm:block w-24 h-5 text-clay-light/70" />
           </div>
 
           <p className="inline-flex items-center gap-2 text-sm tracking-wide text-clay-light motion-safe:animate-fade-up [animation-delay:320ms]">
@@ -74,7 +75,7 @@ export default function Hero({
             {hero.location}
           </p>
 
-          <div className="flex flex-wrap items-center gap-4 pt-3 motion-safe:animate-fade-up [animation-delay:420ms]">
+          <div className="flex flex-wrap items-center justify-center gap-4 pt-3 motion-safe:animate-fade-up [animation-delay:420ms]">
             <BookButton settings={settings} label={hero.primaryCta} variant="primary" />
             <VideoLightbox
               url={hero.videoUrl}
@@ -85,32 +86,11 @@ export default function Hero({
         </div>
       </div>
 
-      {/* Trust-fact strip along the base */}
-      {hero.quickFacts && hero.quickFacts.length > 0 && (
-        <div className="absolute bottom-0 inset-x-0 z-10 border-t border-warmwhite/10 bg-brown-dark/20 backdrop-blur-[2px]">
-          <div className="container-content">
-            <ul className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 py-4 text-warmwhite/85 motion-safe:animate-fade-up [animation-delay:560ms]">
-              {hero.quickFacts.map((f, i) => (
-                <li key={f.label} className="flex items-center">
-                  <span className="inline-flex items-center gap-2.5 text-sm tracking-wide">
-                    <Icon name={f.icon} className="w-4 h-4 text-clay-light" strokeWidth={1.4} />
-                    {f.label}
-                  </span>
-                  {i < hero.quickFacts!.length - 1 && (
-                    <span className="mx-8 hidden h-3 w-px bg-warmwhite/20 sm:inline-block" />
-                  )}
-                </li>
-              ))}
-            </ul>
-          </div>
-        </div>
-      )}
-
       {/* Scroll indicator */}
       <a
         href="#about"
         aria-label={hero.scrollHint}
-        className="group absolute bottom-24 sm:bottom-20 left-1/2 -translate-x-1/2 z-10 hidden sm:flex flex-col items-center gap-2 text-warmwhite/75 hover:text-warmwhite transition-colors"
+        className="group absolute bottom-24 sm:bottom-10 left-1/2 -translate-x-1/2 z-10 hidden sm:flex flex-col items-center gap-2 text-warmwhite/75 hover:text-warmwhite transition-colors"
       >
         <span className="text-[0.6rem] uppercase tracking-wide2">{hero.scrollHint}</span>
         <span className="relative h-9 w-5 rounded-full border border-warmwhite/50">
