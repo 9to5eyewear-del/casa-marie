@@ -1,0 +1,306 @@
+{
+  "settings": {
+    "brandName": "Casa Marie",
+    "logoText": "Casa Marie",
+    "logoTagline": "אילת · ים סוף",
+    "bookingUrl": "https://book.casamarie.co.il",
+    "bookingProvider": "custom",
+    "bookingProviders": {
+      "airbnb": "https://www.airbnb.com/rooms/000000",
+      "booking": "https://www.booking.com/hotel/il/casa-marie.html",
+      "direct": "https://www.casamarie.co.il/book",
+      "external": "https://book.casamarie.co.il",
+      "custom": "https://book.casamarie.co.il"
+    },
+    "address": "רחוב האלמוגים",
+    "city": "אילת",
+    "country": "ישראל",
+    "coordinates": { "lat": 29.5577, "lng": 34.9519 },
+    "phone": "+972-50-000-0000",
+    "whatsapp": "972500000000",
+    "email": "hello@casamarie.co.il",
+    "bookLabel": "להזמנת שהות",
+    "myStayLabel": "השהות שלי"
+  },
+  "navigation": [
+    { "id": "home", "label": "בית", "href": "#home" },
+    { "id": "about", "label": "אודות", "href": "#about" },
+    { "id": "gallery", "label": "גלריה", "href": "#gallery" },
+    { "id": "amenities", "label": "שירותים", "href": "#amenities" },
+    { "id": "discover", "label": "לגלות את אילת", "href": "#discover" },
+    { "id": "location", "label": "מיקום", "href": "#location" },
+    { "id": "reviews", "label": "חוות דעת", "href": "#reviews" },
+    { "id": "contact", "label": "צור קשר", "href": "#contact" }
+  ],
+  "seo": {
+    "title": "Casa Marie — דירת נופש יוקרתית באילת",
+    "description": "דירת נופש בוטיק יוקרתית ברחוב האלמוגים באילת. עיצוב מדברי חמים, במרחק צעדים מים סוף. הזמינו את המפלט השלֵו שלכם ב-Casa Marie.",
+    "keywords": [
+      "Casa Marie",
+      "דירת נופש אילת",
+      "דירה יוקרתית אילת",
+      "נופש בוטיק ים סוף",
+      "רחוב האלמוגים אילת",
+      "שהות יוקרה אילת"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+    "ogType": "website",
+    "twitterCard": "summary_large_image"
+  },
+  "hero": {
+    "eyebrow": "אירוח בוטיק · אילת",
+    "title": "Casa Marie",
+    "subtitle": "דירת נופש יוקרתית באילת",
+    "location": "רחוב האלמוגים, אילת",
+    "backgroundImage": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2100&q=80",
+    "backgroundVideo": null,
+    "primaryCta": "להזמנת שהות",
+    "secondaryCta": "צפו בסרטון",
+    "videoUrl": "https://www.youtube.com/embed/ScMzIvxBSi4",
+    "scrollHint": "גללו לגילוי",
+    "quickFacts": [
+      { "icon": "guests", "label": "עד 6 אורחים" },
+      { "icon": "bed", "label": "2 סוויטות" },
+      { "icon": "beach", "label": "6 דק׳ מהים" },
+      { "icon": "star", "label": "4.97 · Superhost" }
+    ]
+  },
+  "highlights": {
+    "eyebrow": "הדירה",
+    "title": "עוצבה לרוגע מושלם",
+    "items": [
+      { "icon": "guests", "label": "אורחים", "value": "עד 6" },
+      { "icon": "bed", "label": "חדרי שינה", "value": "2 סוויטות" },
+      { "icon": "bath", "label": "חדרי רחצה", "value": "2 מלאים" },
+      { "icon": "beach", "label": "אל החוף", "value": "6 דק׳ הליכה" },
+      { "icon": "wifi", "label": "אינטרנט", "value": "סיב 300" },
+      { "icon": "ac", "label": "מיזוג", "value": "מיזוג מלא" },
+      { "icon": "kitchen", "label": "מטבח", "value": "מאובזר במלואו" },
+      { "icon": "parking", "label": "חניה", "value": "פרטית" }
+    ]
+  },
+  "about": {
+    "eyebrow": "ברוכים הבאים ל-Casa Marie",
+    "title": "מפלט של יוקרה שקטה בין המדבר לים",
+    "paragraphs": [
+      "Casa Marie היא דירת בוטיק שנוצרה עבור מטיילים המעריכים שקט, אור ועיצוב מוקפד. אבן חמה, פשתן טבעי וגווני מדבר רכים יוצרים תחושת רוגע כבר מרגע הכניסה.",
+      "במרחק רגעים מים סוף ועטופה בהרי אילת, הדירה היא מקדש פרטי — מעוצבת בקפידה, מרווחת ומטופחת כמו בית ולא כמו השכרה.",
+      "אנחנו שומרים על הפשטות: מצעים משובחים, מטבח מאובזר במלואו, מרפסת שטופת שמש וכל מה שצריך כדי להאט ולהישאר עוד קצת."
+    ],
+    "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=80",
+    "imageSecondary": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=80",
+    "signature": "— משפחת Casa Marie",
+    "stats": [
+      { "value": "4.97", "label": "דירוג אורחים" },
+      { "value": "+120", "label": "שהיות מאושרות" },
+      { "value": "6 דק׳", "label": "אל הים" }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "גלריה",
+    "title": "כל פינה, מחושבת",
+    "subtitle": "מבט מקרוב אל האור, המרקמים והנופים של Casa Marie.",
+    "categories": [
+      { "id": "all", "label": "הכול" },
+      { "id": "living", "label": "סלון" },
+      { "id": "bedrooms", "label": "חדרי שינה" },
+      { "id": "kitchen", "label": "מטבח" },
+      { "id": "terrace", "label": "מרפסת" },
+      { "id": "views", "label": "נופים" }
+    ],
+    "images": [
+      { "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80", "alt": "סלון שטוף שמש עם ספת פשתן רכה", "category": "living", "span": "tall" },
+      { "src": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80", "alt": "חדר שינה ראשי שלֵו בגוונים חמים", "category": "bedrooms" },
+      { "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80", "alt": "מטבח מודרני מאובזר במלואו", "category": "kitchen", "span": "wide" },
+      { "src": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=900&q=80", "alt": "מרפסת פרטית עם נוף מדברי", "category": "terrace", "span": "tall" },
+      { "src": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80", "alt": "חדר שינה שני עם אור טבעי", "category": "bedrooms" },
+      { "src": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80", "alt": "חלל מחיה פתוח עם מרקמי אבן", "category": "living" },
+      { "src": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80", "alt": "חדר שינה מואר עם מצעי פשתן", "category": "bedrooms", "span": "tall" },
+      { "src": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=80", "alt": "הרי אילת בשעת הזהב", "category": "views", "span": "wide" },
+      { "src": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80", "alt": "פינת מחיה אלגנטית עם נגיעות חמות", "category": "living" },
+      { "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80", "alt": "קו החוף של ים סוף סמוך לדירה", "category": "views", "span": "tall" },
+      { "src": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80", "alt": "חדר רחצה בסגנון ספא עם אבן טבעית", "category": "living" },
+      { "src": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=900&q=80", "alt": "בריכה על הגג עם קו רקיע מדברי", "category": "terrace", "span": "wide" }
+    ]
+  },
+  "videoTeaser": {
+    "eyebrow": "סרט",
+    "title": "הרגישו את האור עוד לפני שתגיעו",
+    "body": "סרט קצר דרך החדרים, המרפסת ואור המדבר של Casa Marie.",
+    "poster": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=80",
+    "videoUrl": "https://www.youtube.com/embed/ScMzIvxBSi4",
+    "cta": "לצפייה בסרט"
+  },
+  "videos": {
+    "eyebrow": "סיורי וידאו",
+    "title": "היכנסו פנימה",
+    "subtitle": "סיורים מודרכים בדירה ובשכונה.",
+    "items": [
+      { "provider": "youtube", "url": "https://www.youtube.com/embed/ScMzIvxBSi4", "thumbnail": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80", "title": "סיור בדירה", "duration": "2:14" },
+      { "provider": "youtube", "url": "https://www.youtube.com/embed/aqz-KE-bpKQ", "thumbnail": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=80", "title": "המרפסת בשעת הזהב", "duration": "1:48" },
+      { "provider": "youtube", "url": "https://www.youtube.com/embed/ScMzIvxBSi4", "thumbnail": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=800&q=80", "title": "השכונה", "duration": "3:02" }
+    ]
+  },
+  "amenities": {
+    "eyebrow": "שירותים",
+    "title": "הכול מחושב, שום דבר מיותר",
+    "subtitle": "פרטים משובחים ונוחות שקטה לשהות רגועה באמת.",
+    "items": [
+      { "icon": "wifi", "title": "אינטרנט סיב", "desc": "סיב מהיר 300Mb בכל הדירה, אידיאלי לעבודה או צפייה." },
+      { "icon": "ac", "title": "בקרת אקלים", "desc": "מיזוג אוויר בשליטה נפרדת בכל חדר." },
+      { "icon": "kitchen", "title": "מטבח שף", "desc": "מאובזר במלואו עם כלים איכותיים ומכונת נספרסו." },
+      { "icon": "tv", "title": "טלוויזיה חכמה", "desc": "מסכים חכמים תלויים על הקיר עם האפליקציות האהובות." },
+      { "icon": "parking", "title": "חניה פרטית", "desc": "חניה שמורה בבניין, ללא עלות לאורחים." },
+      { "icon": "beach", "title": "גישה לחוף", "desc": "הליכה נעימה של שש דקות אל חוף ים סוף." },
+      { "icon": "towel", "title": "מצעי מלון", "desc": "מצעי כותנה פריכים ומגבות רכות, מגוהצים ורעננים." },
+      { "icon": "washer", "title": "כביסה", "desc": "מכונת כביסה ומייבש בבית עם חומרי כביסה איכותיים." },
+      { "icon": "coffee", "title": "מגש קבלת פנים", "desc": "קפה מקומי, תה ופינוק מדברי קטן עם ההגעה." },
+      { "icon": "safe", "title": "כספת בחדר", "desc": "כספת דיגיטלית מאובטחת לחפצי ערך ומסמכים." },
+      { "icon": "workspace", "title": "פינת עבודה", "desc": "פינת עבודה שקטה לבוקר עבודה מזדמן." },
+      { "icon": "balcony", "title": "מרפסת שמש", "desc": "מרפסת פרטית עם ישיבה נוחה ונוף מדברי." }
+    ]
+  },
+  "discover": {
+    "eyebrow": "הסביבה",
+    "title": "לגלות את אילת",
+    "subtitle": "היכן שהמדבר פוגש את ים סוף — פינה חמה ושטופת שמש בישראל, לגלות בקצב שלכם.",
+    "items": [
+      { "icon": "coral", "title": "שמורת האלמוגים", "desc": "אחת משוניות האלמוגים הצפוניות בעולם, שוקקת צבע.", "distance": "10 דק׳ נסיעה" },
+      { "icon": "beach", "title": "חופי ים סוף", "desc": "מים צלולים ורגועים וחול זהוב לאורך הטיילת.", "distance": "6 דק׳ הליכה" },
+      { "icon": "mountain", "title": "הרי אילת", "desc": "שבילים דרמטיים, קניונים ונקודות תצפית בשעת הזהב.", "distance": "15 דק׳ נסיעה" },
+      { "icon": "restaurant", "title": "מסעדות ויין", "desc": "מסעדות על הים, שולחנות שף ומטבחים מקומיים.", "distance": "5 דק׳ הליכה" },
+      { "icon": "coffee", "title": "קפה ובתי קפה", "desc": "בתי קפה איכותיים ופינות בוקר מוצלות.", "distance": "3 דק׳ הליכה" },
+      { "icon": "shopping", "title": "קניות ושוק", "desc": "בוטיקים, קניונים והטיילת התוססת של אילת.", "distance": "8 דק׳ הליכה" },
+      { "icon": "waves", "title": "צלילה ושנורקלינג", "desc": "מרכזי צלילה מהמובילים בעולם וסירות עם תחתית זכוכית.", "distance": "12 דק׳ נסיעה" },
+      { "icon": "sun", "title": "טיולי מדבר", "desc": "פארק תמנע, טיולי ג׳יפים וערבים תחת כוכבי המדבר.", "distance": "25 דק׳ נסיעה" }
+    ]
+  },
+  "location": {
+    "eyebrow": "מיקום",
+    "title": "ממוקמת בשלמות ברחוב האלמוגים",
+    "subtitle": "שקט מגורים, במרחק רגעים מהים, מהמסעדות ומהטיילת.",
+    "distances": [
+      { "icon": "beach", "label": "חוף ים סוף", "time": "6 דק׳ הליכה" },
+      { "icon": "restaurant", "label": "מסעדות", "time": "5 דק׳ הליכה" },
+      { "icon": "shopping", "label": "קניות וטיילת", "time": "8 דק׳ הליכה" },
+      { "icon": "coffee", "label": "בתי קפה ושוק", "time": "3 דק׳ הליכה" },
+      { "icon": "coral", "label": "שמורת האלמוגים", "time": "10 דק׳ נסיעה" },
+      { "icon": "airport", "label": "נמל התעופה רמון", "time": "18 דק׳ נסיעה" }
+    ],
+    "mapEmbedUrl": "https://www.google.com/maps?q=Ha'Almogim+Street,+Eilat,+Israel&output=embed",
+    "navigationUrl": "https://www.google.com/maps/dir/?api=1&destination=Ha%27Almogim+Street+Eilat+Israel",
+    "navigateLabel": "לניווט"
+  },
+  "reviewsGoogle": {
+    "eyebrow": "ביקורות Google",
+    "title": "אהובה על האורחים שלנו",
+    "subtitle": "מילים אמיתיות ממטיילים שקראו ל-Casa Marie בית.",
+    "rating": 4.9,
+    "count": 87,
+    "reviewsLabel": "ביקורות",
+    "source": "placeholder",
+    "reviews": [
+      { "name": "דניאל ר.", "photo": "https://i.pravatar.cc/120?img=12", "date": "מאי 2026", "rating": 5, "text": "מהמם לחלוטין. העיצוב, האור, השקט — הרגשנו כמו במלון בוטיק אבל עם החום של בית אמיתי. נחזור בכל שנה.", "photos": ["https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=300&q=70"] },
+      { "name": "מאיה ל.", "photo": "https://i.pravatar.cc/120?img=32", "date": "אפריל 2026", "rating": 5, "text": "נקי, אלגנטי וכל כך קרוב לים. חשבו על כל פרט. מגש קבלת הפנים היה נגיעה מקסימה.", "photos": [] },
+      { "name": "יונתן ק.", "photo": "https://i.pravatar.cc/120?img=15", "date": "מרץ 2026", "rating": 5, "text": "אחד המקומות הכי יפים ששהינו בהם בישראל. שליו, נקי למופת ומעוצב להפליא. ממליץ בחום.", "photos": ["https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=300&q=70"] },
+      { "name": "שרה ב.", "photo": "https://i.pravatar.cc/120?img=45", "date": "פברואר 2026", "rating": 5, "text": "המרפסת בשקיעה בלתי נשכחת. המארחים חמים וזמינים. מפלט אמיתי.", "photos": [] }
+    ]
+  },
+  "reviewsAirbnb": {
+    "eyebrow": "ביקורות Airbnb",
+    "title": "מועדף אורחים",
+    "subtitle": "מדורגת בעקביות בין השהיות המובילות באילת.",
+    "rating": 4.97,
+    "count": 64,
+    "reviewsLabel": "ביקורות",
+    "source": "placeholder",
+    "reviews": [
+      { "name": "אמה ט.", "photo": "https://i.pravatar.cc/120?img=20", "date": "יוני 2026", "rating": 5, "text": "חוויית Superhost מתחילתה ועד סופה. הדירה אפילו יפה יותר במציאות.", "photos": [] },
+      { "name": "נועה ועמיר", "photo": "https://i.pravatar.cc/120?img=8", "date": "מאי 2026", "rating": 5, "text": "מיקום מושלם, ניקיון ללא רבב ועיצוב שרוצים לצלם בלי סוף.", "photos": ["https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=300&q=70"] },
+      { "name": "מיכאל ס.", "photo": "https://i.pravatar.cc/120?img=53", "date": "אפריל 2026", "rating": 5, "text": "שקט, יוקרתי וממוקם נהדר. הצ׳ק-אין היה חלק. חמישה כוכבים בקלות.", "photos": [] }
+    ]
+  },
+  "faq": {
+    "eyebrow": "כדאי לדעת",
+    "title": "שאלות נפוצות",
+    "items": [
+      { "q": "מהן שעות הכניסה והיציאה?", "a": "כניסה החל מהשעה 15:00 ויציאה עד 11:00. לרוב ניתן לתאם גמישות לפי בקשה." },
+      { "q": "כמה רחוק החוף?", "a": "חוף ים סוף במרחק הליכה נעימה של שש דקות מהדירה." },
+      { "q": "האם יש חניה?", "a": "כן — חניה פרטית בבניין כלולה ללא עלות נוספת לאורחים שלנו." },
+      { "q": "האם ניתן לשהות תקופות ארוכות?", "a": "בהחלט. אנחנו מארחים בשמחה שהיות ארוכות ומציעים מחירים מיוחדים לשבוע ולחודש." },
+      { "q": "איך מזמינים?", "a": "פשוט לחצו על כל כפתור \"להזמנת שהות\" בעמוד. תודרכו להזמנה מאובטחת תוך רגעים." }
+    ]
+  },
+  "contact": {
+    "eyebrow": "צור קשר",
+    "title": "נשמח לארח אתכם",
+    "subtitle": "שאלות על תאריכים, על הדירה או על אילת? בדרך כלל נחזור אליכם תוך שעה.",
+    "phoneLabel": "התקשרו",
+    "whatsappLabel": "וואטסאפ",
+    "emailLabel": "אימייל",
+    "form": {
+      "name": "שם מלא",
+      "email": "כתובת אימייל",
+      "phone": "טלפון",
+      "dates": "תאריכים מועדפים",
+      "guests": "אורחים",
+      "message": "ההודעה שלכם",
+      "submit": "שליחת פנייה",
+      "success": "תודה — נחזור אליכם בהקדם.",
+      "consent": "אני מאשר/ת ליצור עמי קשר בנוגע לפנייה.",
+      "guestsOptions": ["1–2 אורחים", "3–4 אורחים", "5–6 אורחים"]
+    },
+    "social": [
+      { "platform": "instagram", "url": "https://instagram.com/casamarie" },
+      { "platform": "facebook", "url": "https://facebook.com/casamarie" },
+      { "platform": "whatsapp", "url": "https://wa.me/972500000000" }
+    ]
+  },
+  "mystay": {
+    "navLabel": "השהות שלי",
+    "eyebrow": "פורטל אורחים · בקרוב",
+    "title": "השהות שלי",
+    "subtitle": "הקונסיירז׳ הפרטי שלכם לכל מה שלפני, במהלך ואחרי הביקור ב-Casa Marie.",
+    "comingSoon": "פורטל האורחים בהכנה. בקרוב תוכלו לנהל מכאן את כל השהות שלכם.",
+    "lookupLabel": "איתור ההזמנה שלי",
+    "features": [
+      { "icon": "key", "title": "צ׳ק-אין דיגיטלי", "desc": "דלגו על הקבלה — בצעו צ׳ק-אין מהנייד עוד לפני שתגיעו." },
+      { "icon": "lock", "title": "גישה במנעול חכם", "desc": "קוד דלת זמני ומאובטח שנוצר במיוחד לשהות שלכם." },
+      { "icon": "guide", "title": "מדריך הבית", "desc": "פרטי אינטרנט, הוראות וכל מה שקשור לדירה." },
+      { "icon": "concierge", "title": "קונסיירז׳ AI", "desc": "המלצות ותשובות מיידיות, בכל שעה." },
+      { "icon": "chat", "title": "צ׳אט וואטסאפ", "desc": "שלחו לנו הודעה ישירות לכל דבר שתצטרכו במהלך השהות." },
+      { "icon": "recommend", "title": "המלצות בסביבה", "desc": "חופים, מסעדות וחוויות מדבר נבחרים בקפידה." },
+      { "icon": "calendar", "title": "הארכה או הזמנה חוזרת", "desc": "הוסיפו לילות או תכננו את החופשה הבאה בכמה הקשות." },
+      { "icon": "invoice", "title": "תשלומים וחשבוניות", "desc": "תשלומים מאובטחים וחשבוניות מיידיות, הכול במקום אחד." }
+    ]
+  },
+  "footer": {
+    "tagline": "דירת נופש בוטיק יוקרתית, במקום בו מדבר אילת פוגש את ים סוף.",
+    "socialTitle": "עקבו אחרינו",
+    "columns": [
+      {
+        "title": "לגלות",
+        "links": [
+          { "id": "about", "label": "אודות", "href": "#about" },
+          { "id": "gallery", "label": "גלריה", "href": "#gallery" },
+          { "id": "amenities", "label": "שירותים", "href": "#amenities" },
+          { "id": "discover", "label": "לגלות את אילת", "href": "#discover" }
+        ]
+      },
+      {
+        "title": "השהות",
+        "links": [
+          { "id": "location", "label": "מיקום", "href": "#location" },
+          { "id": "reviews", "label": "חוות דעת", "href": "#reviews" },
+          { "id": "contact", "label": "צור קשר", "href": "#contact" },
+          { "id": "mystay", "label": "השהות שלי", "href": "/he/my-stay" }
+        ]
+      }
+    ],
+    "legal": [
+      { "id": "privacy", "label": "מדיניות פרטיות", "href": "#" },
+      { "id": "terms", "label": "תנאי שימוש", "href": "#" }
+    ],
+    "copyright": "Casa Marie. כל הזכויות שמורות."
+  }
+}

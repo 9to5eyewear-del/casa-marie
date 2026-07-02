@@ -1,0 +1,306 @@
+{
+  "settings": {
+    "brandName": "Casa Marie",
+    "logoText": "Casa Marie",
+    "logoTagline": "Eilat · Red Sea",
+    "bookingUrl": "https://book.casamarie.co.il",
+    "bookingProvider": "custom",
+    "bookingProviders": {
+      "airbnb": "https://www.airbnb.com/rooms/000000",
+      "booking": "https://www.booking.com/hotel/il/casa-marie.html",
+      "direct": "https://www.casamarie.co.il/book",
+      "external": "https://book.casamarie.co.il",
+      "custom": "https://book.casamarie.co.il"
+    },
+    "address": "Ha'Almogim Street",
+    "city": "Eilat",
+    "country": "Israel",
+    "coordinates": { "lat": 29.5577, "lng": 34.9519 },
+    "phone": "+972-50-000-0000",
+    "whatsapp": "972500000000",
+    "email": "hello@casamarie.co.il",
+    "bookLabel": "Book Your Stay",
+    "myStayLabel": "My Stay"
+  },
+  "navigation": [
+    { "id": "home", "label": "Home", "href": "#home" },
+    { "id": "about", "label": "About", "href": "#about" },
+    { "id": "gallery", "label": "Gallery", "href": "#gallery" },
+    { "id": "amenities", "label": "Amenities", "href": "#amenities" },
+    { "id": "discover", "label": "Discover Eilat", "href": "#discover" },
+    { "id": "location", "label": "Location", "href": "#location" },
+    { "id": "reviews", "label": "Guest Reviews", "href": "#reviews" },
+    { "id": "contact", "label": "Contact", "href": "#contact" }
+  ],
+  "seo": {
+    "title": "Casa Marie — Luxury Vacation Apartment in Eilat",
+    "description": "A luxury boutique vacation apartment on Ha'Almogim Street, Eilat. Warm desert design, steps from the Red Sea. Book your serene escape at Casa Marie.",
+    "keywords": [
+      "Casa Marie",
+      "Eilat luxury apartment",
+      "vacation rental Eilat",
+      "boutique apartment Red Sea",
+      "Ha'Almogim Street Eilat",
+      "luxury stay Eilat"
+    ],
+    "ogImage": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80",
+    "ogType": "website",
+    "twitterCard": "summary_large_image"
+  },
+  "hero": {
+    "eyebrow": "Boutique Hospitality · Eilat",
+    "title": "Casa Marie",
+    "subtitle": "Luxury Vacation Apartment in Eilat",
+    "location": "Ha'Almogim Street, Eilat",
+    "backgroundImage": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=2100&q=80",
+    "backgroundVideo": null,
+    "primaryCta": "Book Your Stay",
+    "secondaryCta": "Watch Video",
+    "videoUrl": "https://www.youtube.com/embed/ScMzIvxBSi4",
+    "scrollHint": "Scroll to explore",
+    "quickFacts": [
+      { "icon": "guests", "label": "Up to 6 guests" },
+      { "icon": "bed", "label": "2 suites" },
+      { "icon": "beach", "label": "6 min to the sea" },
+      { "icon": "star", "label": "4.97 · Superhost" }
+    ]
+  },
+  "highlights": {
+    "eyebrow": "The Residence",
+    "title": "Designed for effortless calm",
+    "items": [
+      { "icon": "guests", "label": "Guests", "value": "Up to 6" },
+      { "icon": "bed", "label": "Bedrooms", "value": "2 Suites" },
+      { "icon": "bath", "label": "Bathrooms", "value": "2 Full" },
+      { "icon": "beach", "label": "To the Beach", "value": "6 min walk" },
+      { "icon": "wifi", "label": "Wi-Fi", "value": "Fibre 300" },
+      { "icon": "ac", "label": "Climate", "value": "Full A/C" },
+      { "icon": "kitchen", "label": "Kitchen", "value": "Fully Equipped" },
+      { "icon": "parking", "label": "Parking", "value": "Private" }
+    ]
+  },
+  "about": {
+    "eyebrow": "Welcome to Casa Marie",
+    "title": "A quiet luxury retreat on the edge of the desert and the sea",
+    "paragraphs": [
+      "Casa Marie is a boutique residence created for travellers who value stillness, light and considered design. Warm stone, natural linen and soft desert tones set a tone of calm the moment you arrive.",
+      "Just moments from the Red Sea and framed by the Eilat mountains, the apartment is a private sanctuary — thoughtfully composed, generously spaced and cared for like a home rather than a rental.",
+      "We keep things simple: fine bedding, a fully equipped kitchen, a sunlit terrace and everything you need to slow down and stay a while."
+    ],
+    "image": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=1100&q=80",
+    "imageSecondary": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=80",
+    "signature": "— The Casa Marie Family",
+    "stats": [
+      { "value": "4.97", "label": "Guest rating" },
+      { "value": "120+", "label": "Happy stays" },
+      { "value": "6 min", "label": "To the sea" }
+    ]
+  },
+  "gallery": {
+    "eyebrow": "Gallery",
+    "title": "Every corner, considered",
+    "subtitle": "A closer look at the light, the textures and the views of Casa Marie.",
+    "categories": [
+      { "id": "all", "label": "All" },
+      { "id": "living", "label": "Living" },
+      { "id": "bedrooms", "label": "Bedrooms" },
+      { "id": "kitchen", "label": "Kitchen" },
+      { "id": "terrace", "label": "Terrace" },
+      { "id": "views", "label": "Views" }
+    ],
+    "images": [
+      { "src": "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80", "alt": "Sunlit living room with soft linen sofa", "category": "living", "span": "tall" },
+      { "src": "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80", "alt": "Serene master bedroom in warm tones", "category": "bedrooms" },
+      { "src": "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=900&q=80", "alt": "Fully equipped modern kitchen", "category": "kitchen", "span": "wide" },
+      { "src": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=900&q=80", "alt": "Private terrace with desert view", "category": "terrace", "span": "tall" },
+      { "src": "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=900&q=80", "alt": "Second bedroom with natural light", "category": "bedrooms" },
+      { "src": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=900&q=80", "alt": "Open living space with stone textures", "category": "living" },
+      { "src": "https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=900&q=80", "alt": "Bright bedroom with linen bedding", "category": "bedrooms", "span": "tall" },
+      { "src": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=900&q=80", "alt": "Eilat desert mountains at golden hour", "category": "views", "span": "wide" },
+      { "src": "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=900&q=80", "alt": "Elegant living area with warm accents", "category": "living" },
+      { "src": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80", "alt": "Red Sea shoreline near the residence", "category": "views", "span": "tall" },
+      { "src": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=900&q=80", "alt": "Spa-like bathroom with natural stone", "category": "living" },
+      { "src": "https://images.unsplash.com/photo-1540541338287-41700207dee6?auto=format&fit=crop&w=900&q=80", "alt": "Rooftop pool with desert horizon", "category": "terrace", "span": "wide" }
+    ]
+  },
+  "videoTeaser": {
+    "eyebrow": "Film",
+    "title": "Feel the light before you arrive",
+    "body": "A short film through the rooms, the terrace and the desert light of Casa Marie.",
+    "poster": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1800&q=80",
+    "videoUrl": "https://www.youtube.com/embed/ScMzIvxBSi4",
+    "cta": "Watch the film"
+  },
+  "videos": {
+    "eyebrow": "Video Tours",
+    "title": "Step inside",
+    "subtitle": "Guided walkthroughs of the residence and the neighbourhood.",
+    "items": [
+      { "provider": "youtube", "url": "https://www.youtube.com/embed/ScMzIvxBSi4", "thumbnail": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80", "title": "The residence tour", "duration": "2:14" },
+      { "provider": "youtube", "url": "https://www.youtube.com/embed/aqz-KE-bpKQ", "thumbnail": "https://images.unsplash.com/photo-1512918728675-ed5a9ecdebfd?auto=format&fit=crop&w=800&q=80", "title": "The terrace at golden hour", "duration": "1:48" },
+      { "provider": "youtube", "url": "https://www.youtube.com/embed/ScMzIvxBSi4", "thumbnail": "https://images.unsplash.com/photo-1509316785289-025f5b846b35?auto=format&fit=crop&w=800&q=80", "title": "The neighbourhood", "duration": "3:02" }
+    ]
+  },
+  "amenities": {
+    "eyebrow": "Amenities",
+    "title": "Everything considered, nothing excessive",
+    "subtitle": "Fine essentials and quiet comforts for a truly restful stay.",
+    "items": [
+      { "icon": "wifi", "title": "Fibre Wi-Fi", "desc": "Fast 300Mb fibre throughout, ideal for work or streaming." },
+      { "icon": "ac", "title": "Climate Control", "desc": "Individually controlled air conditioning in every room." },
+      { "icon": "kitchen", "title": "Chef's Kitchen", "desc": "Fully equipped with premium cookware and Nespresso." },
+      { "icon": "tv", "title": "Smart TV", "desc": "Wall-mounted smart TVs with your favourite apps." },
+      { "icon": "parking", "title": "Private Parking", "desc": "Reserved on-site parking, free for guests." },
+      { "icon": "beach", "title": "Beach Access", "desc": "A gentle six-minute walk to the Red Sea shoreline." },
+      { "icon": "towel", "title": "Hotel Linens", "desc": "Crisp cotton linens and plush towels, freshly pressed." },
+      { "icon": "washer", "title": "Laundry", "desc": "In-home washer and dryer with premium detergents." },
+      { "icon": "coffee", "title": "Welcome Tray", "desc": "Local coffee, tea and a small desert welcome on arrival." },
+      { "icon": "safe", "title": "In-Room Safe", "desc": "Secure digital safe for valuables and documents." },
+      { "icon": "workspace", "title": "Quiet Workspace", "desc": "A calm desk nook for the occasional working morning." },
+      { "icon": "balcony", "title": "Sun Terrace", "desc": "Private terrace with lounge seating and desert views." }
+    ]
+  },
+  "discover": {
+    "eyebrow": "The Setting",
+    "title": "Discover Eilat",
+    "subtitle": "Where the desert meets the Red Sea — a warm, sunlit corner of Israel to explore at your own pace.",
+    "items": [
+      { "icon": "coral", "title": "Coral Reef Reserve", "desc": "One of the world's northernmost coral reefs, alive with colour.", "distance": "10 min drive" },
+      { "icon": "beach", "title": "Red Sea Beaches", "desc": "Calm, clear waters and golden sand along the promenade.", "distance": "6 min walk" },
+      { "icon": "mountain", "title": "Eilat Mountains", "desc": "Dramatic desert trails, canyons and golden-hour viewpoints.", "distance": "15 min drive" },
+      { "icon": "restaurant", "title": "Dining & Wine", "desc": "Seafront restaurants, chef tables and relaxed local kitchens.", "distance": "5 min walk" },
+      { "icon": "coffee", "title": "Coffee & Cafés", "desc": "Specialty coffee houses and shaded morning corners.", "distance": "3 min walk" },
+      { "icon": "shopping", "title": "Shopping & Market", "desc": "Boutiques, malls and the lively Eilat promenade.", "distance": "8 min walk" },
+      { "icon": "waves", "title": "Diving & Snorkelling", "desc": "World-class diving centres and glass-bottom boat trips.", "distance": "12 min drive" },
+      { "icon": "sun", "title": "Desert Excursions", "desc": "Timna Park, jeep tours and starlit desert evenings.", "distance": "25 min drive" }
+    ]
+  },
+  "location": {
+    "eyebrow": "Location",
+    "title": "Perfectly placed on Ha'Almogim Street",
+    "subtitle": "Quiet residential calm, moments from the sea, dining and the promenade.",
+    "distances": [
+      { "icon": "beach", "label": "Red Sea Beach", "time": "6 min walk" },
+      { "icon": "restaurant", "label": "Restaurants", "time": "5 min walk" },
+      { "icon": "shopping", "label": "Shopping & Promenade", "time": "8 min walk" },
+      { "icon": "coffee", "label": "Cafés & Market", "time": "3 min walk" },
+      { "icon": "coral", "label": "Coral Reef Reserve", "time": "10 min drive" },
+      { "icon": "airport", "label": "Ramon Airport", "time": "18 min drive" }
+    ],
+    "mapEmbedUrl": "https://www.google.com/maps?q=Ha'Almogim+Street,+Eilat,+Israel&output=embed",
+    "navigationUrl": "https://www.google.com/maps/dir/?api=1&destination=Ha%27Almogim+Street+Eilat+Israel",
+    "navigateLabel": "Get Directions"
+  },
+  "reviewsGoogle": {
+    "eyebrow": "Google Reviews",
+    "title": "Loved by our guests",
+    "subtitle": "Genuine words from travellers who called Casa Marie home.",
+    "rating": 4.9,
+    "count": 87,
+    "reviewsLabel": "reviews",
+    "source": "placeholder",
+    "reviews": [
+      { "name": "Daniel R.", "photo": "https://i.pravatar.cc/120?img=12", "date": "May 2026", "rating": 5, "text": "Absolutely stunning. The design, the light, the calm — it felt like a boutique hotel but with the warmth of a real home. We'll be back every year.", "photos": ["https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=300&q=70"] },
+      { "name": "Maya L.", "photo": "https://i.pravatar.cc/120?img=32", "date": "April 2026", "rating": 5, "text": "Immaculate, elegant and so close to the sea. Every detail was thought through. The welcome tray was a lovely touch.", "photos": [] },
+      { "name": "Jonathan K.", "photo": "https://i.pravatar.cc/120?img=15", "date": "March 2026", "rating": 5, "text": "One of the nicest places we've stayed in Israel. Peaceful, spotless and beautifully styled. Highly recommend.", "photos": ["https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=300&q=70"] },
+      { "name": "Sarah B.", "photo": "https://i.pravatar.cc/120?img=45", "date": "February 2026", "rating": 5, "text": "The terrace at sunset is unforgettable. Hosts were warm and responsive. A true retreat.", "photos": [] }
+    ]
+  },
+  "reviewsAirbnb": {
+    "eyebrow": "Airbnb Reviews",
+    "title": "A Guest Favourite",
+    "subtitle": "Consistently rated among the top stays in Eilat.",
+    "rating": 4.97,
+    "count": 64,
+    "reviewsLabel": "reviews",
+    "source": "placeholder",
+    "reviews": [
+      { "name": "Emma T.", "photo": "https://i.pravatar.cc/120?img=20", "date": "June 2026", "rating": 5, "text": "Superhost experience from start to finish. The apartment is even more beautiful in person.", "photos": [] },
+      { "name": "Noa & Amir", "photo": "https://i.pravatar.cc/120?img=8", "date": "May 2026", "rating": 5, "text": "Perfect location, flawless cleanliness and a design you just want to photograph endlessly.", "photos": ["https://images.unsplash.com/photo-1502672260266-1c1ef2d93688?auto=format&fit=crop&w=300&q=70"] },
+      { "name": "Michael S.", "photo": "https://i.pravatar.cc/120?img=53", "date": "April 2026", "rating": 5, "text": "Quiet, luxurious and so well located. Check-in was seamless. Five stars easily.", "photos": [] }
+    ]
+  },
+  "faq": {
+    "eyebrow": "Good to Know",
+    "title": "Frequently asked",
+    "items": [
+      { "q": "What are the check-in and check-out times?", "a": "Check-in is from 3:00 PM and check-out is by 11:00 AM. Flexible timing can often be arranged on request." },
+      { "q": "How far is the beach?", "a": "The Red Sea shoreline is a gentle six-minute walk from the residence." },
+      { "q": "Is parking available?", "a": "Yes — private on-site parking is included at no extra cost for our guests." },
+      { "q": "Do you allow long stays?", "a": "Absolutely. We welcome longer stays and offer special weekly and monthly rates." },
+      { "q": "How do I book?", "a": "Simply use any \"Book Your Stay\" button on this page. You'll be guided through a secure booking in moments." }
+    ]
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "We'd love to host you",
+    "subtitle": "Questions about dates, the residence or Eilat? We usually reply within the hour.",
+    "phoneLabel": "Call us",
+    "whatsappLabel": "WhatsApp",
+    "emailLabel": "Email",
+    "form": {
+      "name": "Full name",
+      "email": "Email address",
+      "phone": "Phone",
+      "dates": "Preferred dates",
+      "guests": "Guests",
+      "message": "Your message",
+      "submit": "Send enquiry",
+      "success": "Thank you — we'll be in touch shortly.",
+      "consent": "I agree to be contacted about my enquiry.",
+      "guestsOptions": ["1–2 guests", "3–4 guests", "5–6 guests"]
+    },
+    "social": [
+      { "platform": "instagram", "url": "https://instagram.com/casamarie" },
+      { "platform": "facebook", "url": "https://facebook.com/casamarie" },
+      { "platform": "whatsapp", "url": "https://wa.me/972500000000" }
+    ]
+  },
+  "mystay": {
+    "navLabel": "My Stay",
+    "eyebrow": "Guest Portal · Coming Soon",
+    "title": "My Stay",
+    "subtitle": "Your private concierge for everything before, during and after your visit to Casa Marie.",
+    "comingSoon": "The guest portal is being crafted. Soon you'll manage your entire stay from here.",
+    "lookupLabel": "Find my reservation",
+    "features": [
+      { "icon": "key", "title": "Digital Check-in", "desc": "Skip the front desk — check in from your phone before you arrive." },
+      { "icon": "lock", "title": "Smart Lock Access", "desc": "A secure, temporary door code generated just for your stay." },
+      { "icon": "guide", "title": "House Guide", "desc": "WiFi details, instructions and everything about the residence." },
+      { "icon": "concierge", "title": "AI Concierge", "desc": "Instant recommendations and answers, day or night." },
+      { "icon": "chat", "title": "WhatsApp Chat", "desc": "Message us directly for anything you need during your stay." },
+      { "icon": "recommend", "title": "Nearby Recommendations", "desc": "Hand-picked beaches, dining and desert experiences." },
+      { "icon": "calendar", "title": "Extend or Book Again", "desc": "Add nights or plan your next escape in a couple of taps." },
+      { "icon": "invoice", "title": "Payments & Invoices", "desc": "Secure payments and instant invoices, all in one place." }
+    ]
+  },
+  "footer": {
+    "tagline": "A luxury boutique vacation apartment where the Eilat desert meets the Red Sea.",
+    "socialTitle": "Follow along",
+    "columns": [
+      {
+        "title": "Explore",
+        "links": [
+          { "id": "about", "label": "About", "href": "#about" },
+          { "id": "gallery", "label": "Gallery", "href": "#gallery" },
+          { "id": "amenities", "label": "Amenities", "href": "#amenities" },
+          { "id": "discover", "label": "Discover Eilat", "href": "#discover" }
+        ]
+      },
+      {
+        "title": "Stay",
+        "links": [
+          { "id": "location", "label": "Location", "href": "#location" },
+          { "id": "reviews", "label": "Guest Reviews", "href": "#reviews" },
+          { "id": "contact", "label": "Contact", "href": "#contact" },
+          { "id": "mystay", "label": "My Stay", "href": "/en/my-stay" }
+        ]
+      }
+    ],
+    "legal": [
+      { "id": "privacy", "label": "Privacy Policy", "href": "#" },
+      { "id": "terms", "label": "Terms", "href": "#" }
+    ],
+    "copyright": "Casa Marie. All rights reserved."
+  }
+}
